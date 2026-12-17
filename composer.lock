@@ -1,0 +1,57 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "3e436cadbf3225418d4569dc35f692db",
+    "packages": [
+        {
+            "name": "vendor/framework",
+            "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Beraterportal/Framework.git",
+                "reference": "a4a2b70ca164108052d67780a261fb0dc66166f2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Beraterportal/Framework/zipball/a4a2b70ca164108052d67780a261fb0dc66166f2",
+                "reference": "a4a2b70ca164108052d67780a261fb0dc66166f2",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.5"
+            },
+            "default-branch": true,
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Framework\\": "src/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Framework\\Tests\\": "tests/"
+                }
+            },
+            "description": "A lightweight PHP framework",
+            "support": {
+                "source": "https://github.com/Beraterportal/Framework/tree/main",
+                "issues": "https://github.com/Beraterportal/Framework/issues"
+            },
+            "time": "2026-12-17T10:47:44+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {
+        "vendor/framework": 20
+    },
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}

@@ -1,0 +1,11 @@
+{
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/Beraterportal/Framework.git"
+    }
+  ],
+  "require": {
+    "vendor/framework": "dev-main"
+  }
+}
